@@ -176,3 +176,20 @@ twinby-rk.storage.yandexcloud.net
 connectivitycheck.gstatic.com
 plus.yandex.net
 frontend.vh.yandex.ru
+rebus.rustore.ru
+vkpns.rustore.ru
+f358563ead630804237a1efd005321fd.rt.avito.ru
+mobile.yandexadexchange.net
+startup.mobile.yandex.net
+reada loud.googleapis.com
+lisa.ru
+www.ivd.ru
+www.tns-counter.ru
+ad.adriver.ru
+banners.adfox.ru
+surveys.yandex.com
+surveys.yandex.ru
+support.ccleaner.com
+ccleaner.com
+plus.yandex.net
+log.strm.yandex.ru
