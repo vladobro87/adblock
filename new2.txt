@@ -439,7 +439,6 @@ awcm177.awmdm.com
 ccac-cdn.adobe.com
 cdn.schedule.adobe.com
 cdn-prod-ccv.adobe.com
-clientservices.googleapis.com
 cm.everesttech.net
 detect.ffc.adobeoobe.com
 dq4p8hz4ypg6l.cloudfront.net
