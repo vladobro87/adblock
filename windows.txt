@@ -376,8 +376,6 @@ fpdownload.macromedia.com
 genuine.microsoft.com
 geo-prod.do.dsp.mp.microsoft.com
 geover-prod.do.dsp.mp.microsoft.com
-go.microsoft.com
-go.microsoft.com.edgekey.net
 HK2SCH130021344.wns.windows.com
 i1.services.social.microsoft.com
 i1.services.social.microsoft.com.nsatc.net
